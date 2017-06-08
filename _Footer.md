@@ -1,2 +1,1 @@
-![](http://3.bp.blogspot.com/-omFGH0XjKSo/VkPww5Y2z_I/AAAAAAAAAsA/YhQBV2c2N5A/s1600/IMG_20151111_124714579_HDR%255B1%255D.jpg)
-![](http://4.bp.blogspot.com/-BgRUwpaRzqI/VkPw9ad-ajI/AAAAAAAAAsI/t6CzaBaKDAU/s1600/IMG_20151111_125337193_HDR%255B1%255D.jpg)
+💯 
